@@ -1,0 +1,7 @@
+{
+  "package": "drawquarium-trainer",
+  "target": "Drawquarium",
+  "version": "v2.6.3",
+  "arch": "x86_64",
+  "salt": "259630"
+}
